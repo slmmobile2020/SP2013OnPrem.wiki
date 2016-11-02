@@ -1,12 +1,11 @@
 **Simple local file upload to SharePoint Library(will expand this functionality)**
 
-`
 
-
+``
 static void UploadFile(ClientContext context)		
         {
             string libraryName = "Docs";
-            string localFilePath = "C:\\Users\\ukspsmakwana\\Documents\\Partner Scorecard\\Backup\\TeamContribution_JS.js";
+            string localFilePath = "C:\\XXX\\TeamContribution_JS.js";
             List library = null;
             
             // create library if it not exists
@@ -24,4 +23,5 @@ static void UploadFile(ClientContext context)
             library.RootFolder.UploadFile("TeamContribution_JS.js", localFilePath, true);
         }
 
-`
+
+``
